@@ -1,6 +1,6 @@
 [Adblock Plus]
 ! Title: Russian Resources Blocklist
-! Description: Blocks Russian scam networks, ad redirects, torrents, CPA fraud, propaganda sites, and government domains. Protects from phishing, malware, and disinformation.
+! Description: Blocks Russian scam networks, ad redirects, torrents, CPA fraud, propaganda sites, and government domains. Protects from phishing, malware, and disinformation. Original: https://github.com/oleksii-suprun/pi-hole-blocklist
 ! Expires: 7 days
 ! Last modified: 08 Jan 2026 15:48 UTC
 ! Version: 2026.0108.1548.01
@@ -15,7 +15,7 @@
 ||003.ua^
 ||00bloggers.ru^
 ||012eqatk8v8e.xyz^
-01n2e3pac2.com^
+||01n2e3pac2.com^
 ||02194a2ede.com^
 ||026404e350.com^
 ||029qz3xam2qq.xyz^
